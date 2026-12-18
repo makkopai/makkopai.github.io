@@ -14,7 +14,7 @@
 <p>makkopai (the "Operator") sets out below how user information is handled in "Artifact Jar" (the "App"), an app for iOS, iPadOS and macOS.</p>
 <p>Effective date: November 13, 2026</p>
 <h2 id="section-1">1. Our Approach</h2>
-<p>The App saves HTML files made with AI services and other tools ("artifacts") on your device and shows them.</p>
+<p>The App saves HTML files made with AI services and other tools ("artifacts") on your device and shows them. It can also save the text and images of a web page as a single HTML file (a "web clip"). Unless stated otherwise, "artifacts" in this Policy includes web clips.</p>
 <ul>
 <li>You can use the App without creating an account.</li>
 <li><strong>The contents, titles and file names of the artifacts you add, and the data artifacts save on your device, are not sent to the Operator's servers.</strong> They are stored on your device. If you turn on iCloud sync, they are also stored in your own iCloud (section 2).</li>
@@ -25,11 +25,12 @@
 <div class="table"><table>
 <thead><tr><th>Information</th><th>Details</th></tr></thead>
 <tbody>
-<tr><td>Artifacts</td><td>Copies of the HTML files you add</td></tr>
+<tr><td>Artifacts</td><td>Copies of the HTML files you add. A web clip holds the text and images of the page you saved, the address of the original page, the site's name, and the date and time you saved it</td></tr>
 <tr><td>Artifact details</td><td>Title, original file name, date added, date updated, favorites, folders</td></tr>
 <tr><td>Thumbnails</td><td>Small images of each artifact, shown in the library</td></tr>
 <tr><td>Page data</td><td>Data that artifacts save (such as localStorage). As in a web browser, caches and cookies may also be stored</td></tr>
 <tr><td>Display settings</td><td>Theme (light or dark), color palette, sort order, layout and so on</td></tr>
+<tr><td>Import folder location (Mac)</td><td>The location of the folder you chose in Settings for bringing in pages saved from your browser</td></tr>
 <tr><td>Operator announcements</td><td>Announcements loaded, and which ones you closed</td></tr>
 <tr><td>Records for Library Insights and the Health Check</td><td>Features of each artifact (estimated purpose, subject, AI that made it, libraries used, language and size), the days and number of times it was opened, viewing time, how it was added, how often it was updated or deleted, and Health Check results. Used for the "Library Insights" and "Health Check" screens. Page text and titles are not recorded</td></tr>
 </tbody></table></div>
@@ -54,16 +55,24 @@ If you turn on "Sync with iCloud" in Settings, artifacts, artifact details and f
 </ul>
 <p>In these cases, as when you view a web page in a browser, your IP address, device and browser type and similar information are sent to those destinations. <strong>Whether such communication happens, and what it contains, depends on the artifact's contents. The Operator does not control it and is not responsible for how information is handled at those destinations.</strong> Please check each destination's privacy policy.</p>
 <p>Links inside an artifact open in your device's default browser (such as Safari), not in the App.</p>
+<p><strong>Communication when saving a web clip</strong><br>
+When you save a web page from the share sheet on iPhone or iPad, the App connects from your device directly to that page's site, and loads the page (when only a link was shared) and the images in it.</p>
+<ul>
+<li>As when you view the page in a browser, your IP address, device and browser type and similar information are sent to that site and to the servers that host its images</li>
+<li>No cookies or sign-in information are sent. Data used for loading is not kept after the clip is saved</li>
+<li>The page and images are put together into one file on your device. Nothing passes through the Operator's servers, and the Operator does not learn which pages you save</li>
+</ul>
+<p>When the App shows a saved web clip, the page's scripts do not run and nothing is loaded from outside. The communication by artifacts described above does not happen with web clips.</p>
 <h2 id="section-4">4. Information the Operator Receives</h2>
 <p>The only information the Operator receives, or that is sent outside through mechanisms the Operator built into the App, is described in sections 5 (advertising) and 6 (usage statistics).</p>
 <p>To show announcements from the Operator (such as new features or updates), the App also loads an announcement file that the Operator places on GitHub Pages, when it starts and at similar times (at most once every 12 hours). As with loading any web page, this sends information needed for the connection, such as your IP address and device and OS type, to GitHub, Inc. No information that identifies you is sent, and the Operator does not receive records of this connection. The announcement file carries the Operator's digital signature, and the App shows only announcements whose signature it can verify.</p>
 <h2 id="section-5">5. Advertising</h2>
 <p>On iPhone and iPad, the App uses Google AdMob, an ad service provided by Google LLC, to show the following ads. No ads are shown on Mac. If you have purchased the Paid Features, no ads are shown and AdMob is not started.</p>
 <ul>
-<li>An ad at the bottom of the library screen (banner ad)</li>
+<li>An ad on the library screen (banner ad)</li>
+<li>An ad at the top of the screen that displays an artifact, after it has been shown for 3 minutes (banner ad). Not shown on web clips</li>
 <li>An ad you can choose to watch to increase how many artifacts you can save (rewarded ad)</li>
 </ul>
-<p>No ads are shown on the screen that displays an artifact.</p>
 <p>AdMob collects information such as the following to serve ads, measure their effectiveness and prevent fraud:</p>
 <ul>
 <li>Your device's advertising identifier (IDFA), only if you allow it in iOS's "Allow Tracking" prompt</li>
@@ -126,7 +135,7 @@ Email: <a href="mailto:makkopai.apps.si@gmail.com">makkopai.apps.si@gmail.com</a
 <p>The Operator's name and address will be provided without delay on request to the contact above. Apart from inquiry emails, the Operator does not store users' personal information, so there may be no information to disclose in response to a request.</p>
 <h2 id="section-12">12. Changes</h2>
 <p>The Operator may revise this Policy to follow changes in law or in the App's features. Important changes will be announced in the App or on this page.</p>
-<p>Last revised: November 13, 2026</p>
+<p>Last revised: December 19, 2026</p>
 <h2 id="section-13">13. Language</h2>
 <p>This Policy is written in Japanese and translated into English. If the Japanese and English versions differ, the Japanese version prevails.</p>
 
